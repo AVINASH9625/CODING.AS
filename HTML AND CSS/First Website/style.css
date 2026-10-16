@@ -1,0 +1,140 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: gillsans, sans-serif;
+}
+
+html, body{
+    height: 100%;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    background-color: #f5f5f5;
+}
+
+#main{
+    height: 100%;
+    width: 100%;
+    background-color: #eeeeee;
+}
+#header{
+    height: 10%;
+    width: 100%;
+    background-color: #53c0d6;
+    position: fixed;
+    display: flex;
+    align-items: center;
+}
+#fakeheader{
+    height: 10%;
+    width: 100%;
+}
+#page1{
+    height: 90%;
+    width: 100%;
+    background-color: #316fad;
+}
+#page2{
+    height: 90vh;
+    width: 100%;
+    background-color: #e7e6e8;
+}
+.text{
+    margin: 10px;
+    color: #5b0d4f;
+}
+#logo{
+    height: 100%;
+    width: 100px;
+    margin-left: 10px;
+    background-color: #53c0d6;
+}
+
+#logo img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+#contactdetails{
+    position: absolute;
+    right: 10px;
+    color: #5b0d4f;
+    margin-right: 10px;
+    text-align: center;
+    text-width: small;
+}
+
+.icon{
+    padding: 5px;
+    border-radius: 50%;
+}
+.icon:hover{
+    background-color: #2c282b;
+    color: #ffffff;
+}
+#loginbutton{
+    margin-right: 10px;
+    padding: 5px;
+    border-radius: 50px;
+    display: flex;
+}
+#loginbutton:hover{
+    background-color: #2c282b;
+    color: #ffffff;
+}
+#try{
+    margin-right: 10px;
+    padding: 5px 10px;
+    
+}
+#try:hover{
+    background-color: #2c282b;
+    color: #1a0b80;
+    border-radius: 50px;
+    background-color: #c07b14;
+}
+
+.text:hover{
+    color: #ffffff;
+}
+
+#strip{
+    height: 8%;
+    width: 100%;
+    background-color: #f0edf3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #5b0d4f;
+}
+#content{
+    height: 76%;
+    width: 100%;
+    background-color: #e1e2e3;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+#lstrip{
+    height: 16%;
+    width: 100%;
+    background-color: #bcccbd;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #1a148e;
+    text-align: center;
+}
+
+#box1{
+    height: 90%;
+    width: 47%;
+    background-color: #737773;
+    margin-right: 10px;
+}
+#box2{
+    height: 90%;
+    width: 47%;
+    background-color: #555456;
+    margin-left: 10px;
+}
