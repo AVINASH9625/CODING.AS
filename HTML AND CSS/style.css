@@ -10,3 +10,19 @@ h1{
     text-align: center; 
     color:rgb(187, 141, 15);
 }
+
+img{
+    width: 200px;
+    height: 200px;
+    border: 3px solid rgb(14, 14, 16);
+    display: block;
+    margin: 20px;
+
+}
+#eren{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    
+}

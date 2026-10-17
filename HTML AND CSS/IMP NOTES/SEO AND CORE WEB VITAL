@@ -1,0 +1,4 @@
+1) SEO and CORE WEB VITAL (2.5 - 4.5 seconds or 100 milliseconds)
+    a) CLS - Cumulative Layout Shift (Minimum page load time)
+    b) LCP - Largest Contentful Paint (Minimum largest image load time)
+    c) FID - First Input Delay (Minimum input time)
