@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Animesh Kumar | Graphic Designer</title>
+  <meta name="description" content="Portfolio of Animesh Kumar, a graphic designer working on logos, branding, posters, social media creatives and video editing.">
+
+  <!-- Fonts: Anton (giant headings) + Manrope (body). Needs internet to load. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header">
+    <a class="logo" href="#home">Animesh Kumar</a>
+    <nav class="nav" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#skills">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ============ HERO ============ -->
+    <!-- To change the giant word, edit the text inside .hero-word -->
+    <section class="hero" id="home">
+      <h1 class="hero-word" aria-label="Animesh Kumar, Graphic Designer">DESIGNER</h1>
+
+      <!-- Put a cutout photo (transparent PNG) at images/animesh.png -->
+      <img class="hero-photo" src="images/animesh.png" alt="Portrait of Animesh Kumar"
+           onerror="this.style.display='none'">
+
+      <div class="hero-info hero-info-left">
+        <p class="hero-name">Animesh Kumar</p>
+        <p>Graphic Designer</p>
+        <p>Logos, posters, social media, video</p>
+        <a class="hero-email" href="mailto:animeshk540@gmail.com">animeshk540@gmail.com</a>
+      </div>
+
+      <div class="hero-info hero-info-right">
+        <p>Photoshop, Illustrator, After Effects, Premiere Pro</p>
+        <p class="hero-tagline">Designs that make your brand easy to remember.</p>
+        <a class="button" href="#work">View my work</a>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section about" id="about">
+      <!-- EDIT: rewrite this statement in Animesh's own words -->
+      <p class="statement">
+        Hi, I&rsquo;m Animesh Kumar.
+        <em>Graphic designer</em> for brands that want to be noticed, remembered and trusted.
+      </p>
+
+      <div class="about-grid">
+        <ul class="contact-list">
+          <li><a href="https://www.instagram.com/animesh_sahanii" target="_blank" rel="noopener">@animesh_sahanii</a></li>
+          <li><a href="mailto:animeshk540@gmail.com">animeshk540@gmail.com</a></li>
+          <!-- EDIT: add a phone / WhatsApp number or delete this line -->
+          <li><a href="tel:+910000000000">+91 00000 00000</a></li>
+        </ul>
+
+        <div class="about-text">
+          <!-- EDIT: replace with a short personal paragraph -->
+          <p>Animesh creates logos, brand identities, posters, social media creatives and edited videos. He takes each project from brief to final files, with clean layouts that work on both print and screen.</p>
+          <div class="about-actions">
+            <!-- Put the resume PDF next to index.html and name it resume.pdf -->
+            <a class="button" href="resume.pdf" download>Download resume</a>
+            <a class="button button-outline" href="#contact">Hire me</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE / TOOLS / EDUCATION ============ -->
+    <!-- EDIT: replace the text in [brackets] with the real details -->
+    <section class="section section-alt" id="skills">
+      <div class="trio">
+        <div>
+          <h2 class="trio-title">Experience</h2>
+          <p>[Company or studio name]<br>[Role]<br>[City]<br>Since [year]</p>
+        </div>
+        <div>
+          <h2 class="trio-title">Tools</h2>
+          <p>Adobe Photoshop<br>Adobe Illustrator<br>Adobe After Effects<br>Adobe Premiere Pro<br>Canva</p>
+        </div>
+        <div>
+          <h2 class="trio-title">Education</h2>
+          <p>[Course or degree]<br>[Institute]<br>[City]<br>[Year]</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WORK ============ -->
+    <!-- Each category has a big title, a short line, and a tight grid of tiles.
+         Put images in the images/ folder using the file names below.
+         Logos look best on square images, posters on portrait (3:4), videos on 16:9 thumbnails. -->
+    <section class="work" id="work">
+
+      <div class="folio">
+        <div class="folio-head">
+          <h2 class="folio-title">Logos &amp; branding</h2>
+          <p class="folio-desc">Marks and brand identities built to look sharp, from a phone icon to a shop signboard.</p>
+        </div>
+        <div class="grid grid-logos">
+          <a class="card" href="images/logo-1.jpg">
+            <img src="images/logo-1.jpg" alt="Logo 1" onerror="this.style.display='none'">
+            <span class="card-label">Logo 1</span>
+          </a>
+          <a class="card" href="images/logo-2.jpg">
+            <img src="images/logo-2.jpg" alt="Logo 2" onerror="this.style.display='none'">
+            <span class="card-label">Logo 2</span>
+          </a>
+          <a class="card" href="images/logo-3.jpg">
+            <img src="images/logo-3.jpg" alt="Logo 3" onerror="this.style.display='none'">
+            <span class="card-label">Logo 3</span>
+          </a>
+          <a class="card" href="images/logo-4.jpg">
+            <img src="images/logo-4.jpg" alt="Logo 4" onerror="this.style.display='none'">
+            <span class="card-label">Logo 4</span>
+          </a>
+          <a class="card" href="images/logo-5.jpg">
+            <img src="images/logo-5.jpg" alt="Logo 5" onerror="this.style.display='none'">
+            <span class="card-label">Logo 5</span>
+          </a>
+          <a class="card" href="images/logo-6.jpg">
+            <img src="images/logo-6.jpg" alt="Logo 6" onerror="this.style.display='none'">
+            <span class="card-label">Logo 6</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="folio">
+        <div class="folio-head">
+          <h2 class="folio-title">Posters &amp; social media</h2>
+          <p class="folio-desc">Eye-catching posts and print designs for launches, offers and events.</p>
+        </div>
+        <div class="grid grid-posters">
+          <a class="card" href="images/poster-1.jpg">
+            <img src="images/poster-1.jpg" alt="Poster 1" onerror="this.style.display='none'">
+            <span class="card-label">Poster 1</span>
+          </a>
+          <a class="card" href="images/poster-2.jpg">
+            <img src="images/poster-2.jpg" alt="Poster 2" onerror="this.style.display='none'">
+            <span class="card-label">Poster 2</span>
+          </a>
+          <a class="card" href="images/poster-3.jpg">
+            <img src="images/poster-3.jpg" alt="Poster 3" onerror="this.style.display='none'">
+            <span class="card-label">Poster 3</span>
+          </a>
+          <a class="card" href="images/poster-4.jpg">
+            <img src="images/poster-4.jpg" alt="Poster 4" onerror="this.style.display='none'">
+            <span class="card-label">Poster 4</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="folio">
+        <div class="folio-head">
+          <h2 class="folio-title">Video editing</h2>
+          <p class="folio-desc">Reels and promos edited for pace, with clean titles and motion.</p>
+        </div>
+        <!-- Replace each # below with a YouTube / Instagram / Drive link -->
+        <div class="grid grid-videos">
+          <a class="card" href="#">
+            <img src="images/video-1.jpg" alt="Video edit 1" onerror="this.style.display='none'">
+            <span class="card-label">Video edit 1</span>
+          </a>
+          <a class="card" href="#">
+            <img src="images/video-2.jpg" alt="Video edit 2" onerror="this.style.display='none'">
+            <span class="card-label">Video edit 2</span>
+          </a>
+          <a class="card" href="#">
+            <img src="images/video-3.jpg" alt="Video edit 3" onerror="this.style.display='none'">
+            <span class="card-label">Video edit 3</span>
+          </a>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section section-alt" id="contact">
+      <h2 class="section-title">Contact</h2>
+      <div class="contact-grid">
+        <div class="contact-details">
+          <p>Have a project in mind? Send a message with what you need and the deadline.</p>
+          <p><a href="mailto:animeshk540@gmail.com">animeshk540@gmail.com</a></p>
+          <p><a href="https://www.instagram.com/animesh_sahanii" target="_blank" rel="noopener">Instagram: @animesh_sahanii</a></p>
+        </div>
+
+        <!-- CONTACT FORM SETUP (2 minutes):
+             1. Go to formspree.io and sign up free.
+             2. Create a form with animeshk540@gmail.com as the email.
+             3. Copy the form ID and replace YOUR_FORM_ID below. -->
+        <form class="form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" required autocomplete="name">
+
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required autocomplete="email">
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+
+          <button class="button" type="submit">Send message</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Animesh Kumar</p>
+    <a href="#home">Back to top</a>
+  </footer>
+
+</body>
+</html>
